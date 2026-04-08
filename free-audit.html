@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Site Safety Audit — Yogel</title>
+    <meta name="description" content="Apply for Yogel's Free Site Safety Audit — a no-obligation, on-site assessment for UK manufacturers and warehouses. Find out exactly where your site stands.">
+    <link rel="canonical" href="https://yogel.co.uk/free-audit">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ─── RESET ─────────────────────────────────────────────── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1a202c;
+            line-height: 1.6;
+        }
+
+        /* ─── TOKENS ─────────────────────────────────────────────── */
+        :root {
+            --navy:   #003d7a;
+            --navy2:  #00306a;
+            --gold:   #e9b328;
+            --gold2:  #d4a01e;
+            --teal:   #67b2ed;
+            --light:  #f4f7fb;
+            --white:  #ffffff;
+            --mid:    #4a5568;
+            --border: #dde3ec;
+            --radius: 10px;
+        }
+
+        /* ─── LAYOUT WRAPPER ─────────────────────────────────────── */
+        .page-wrap {
+            display: grid;
+            grid-template-columns: 1fr;
+            min-height: 100vh;
+        }
+
+        /* ─── HEADER ─────────────────────────────────────────────── */
+        .lp-header {
+            background: var(--navy);
+            padding: 14px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .lp-header__left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .lp-header img { height: 46px; width: auto; display: block; }
+        .lp-header__sep { width: 1px; height: 34px; background: rgba(255,255,255,.22); }
+        .lp-header__tag {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: rgba(255,255,255,.7);
+            line-height: 1.4;
+        }
+        .lp-header__phone {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+            letter-spacing: 0.01em;
+            white-space: nowrap;
+        }
+        .lp-header__phone:hover { color: var(--gold); }
+
+        /* ─── HERO ───────────────────────────────────────────────── */
+        .lp-hero {
+            background: linear-gradient(150deg, var(--navy) 0%, #005099 100%);
+            padding: 72px 32px 64px;
+            text-align: center;
+            color: #fff;
+        }
+        .lp-hero__inner { max-width: 700px; margin: 0 auto; }
+
+        .lp-hero__pill {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 20px;
+            margin-bottom: 22px;
+        }
+
+        .lp-hero h1 {
+            font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+            font-weight: 800;
+            line-height: 1.12;
+            color: #fff;
+            margin-bottom: 18px;
+        }
+        .lp-hero h1 em {
+            font-style: normal;
+            color: var(--gold);
+        }
+
+        .lp-hero__sub {
+            font-size: 1rem;
+            font-weight: 500;
+            color: rgba(255,255,255,.8);
+            margin-bottom: 10px;
+        }
+
+        .lp-hero__who {
+            display: inline-block;
+            background: rgba(255,255,255,.1);
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 20px;
+            font-size: 0.78rem;
+            color: rgba(255,255,255,.75);
+            padding: 5px 16px;
+            margin-bottom: 32px;
+        }
+
+        .btn-hero {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            padding: 16px 40px;
+            border-radius: 6px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background .2s, transform .15s, box-shadow .2s;
+            letter-spacing: .01em;
+        }
+        .btn-hero:hover {
+            background: var(--gold2);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(233,179,40,.45);
+        }
+        .lp-hero__cta-note {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,.55);
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        /* ─── MAIN CONTENT + STICKY FORM ────────────────────────── */
+        .lp-body {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 56px 32px 72px;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 52px;
+            align-items: start;
+        }
+
+        /* ─── LEFT COLUMN ────────────────────────────────────────── */
+        .lp-left { display: flex; flex-direction: column; gap: 52px; }
+
+        /* Section label */
+        .sec-label {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: var(--teal);
+            margin-bottom: 10px;
+        }
+
+        /* Section heading */
+        .sec-heading {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        /* ── PAIN CARDS (Story: agitate) ─────────────────────────── */
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .pain-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pain-card__icon {
+            width: 40px;
+            height: 40px;
+            background: #fff3cd;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .pain-card__icon svg { width: 20px; height: 20px; }
+
+        .pain-card__title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.3;
+        }
+
+        .pain-card__desc {
+            font-size: 0.8rem;
+            color: var(--mid);
+            line-height: 1.55;
+        }
+
+        /* ── SOLUTION TRANSITION ─────────────────────────────────── */
+        .solution-banner {
+            background: var(--navy);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+        .solution-banner__icon {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .solution-banner__icon svg { width: 24px; height: 24px; }
+        .solution-banner__text strong {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+        .solution-banner__text span {
+            font-size: 0.82rem;
+            color: rgba(255,255,255,.75);
+            line-height: 1.5;
+        }
+
+        /* ── WHAT'S INCLUDED (value stack) ──────────────────────── */
+        .value-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .value-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 18px 18px 16px;
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .value-card__num {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            background: var(--navy);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-top: 1px;
+        }
+
+        .value-card__title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 4px;
+            line-height: 1.3;
+        }
+
+        .value-card__desc {
+            font-size: 0.78rem;
+            color: var(--mid);
+            line-height: 1.5;
+        }
+
+        /* ── WHAT HAPPENS NEXT (numbered steps) ──────────────────── */
+        .steps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .step {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            position: relative;
+        }
+
+        .step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 19px;
+            top: 42px;
+            width: 2px;
+            height: calc(100% - 10px);
+            background: var(--border);
+        }
+
+        .step__num {
+            flex-shrink: 0;
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--navy);
+            z-index: 1;
+        }
+
+        .step__body {
+            padding: 8px 0 28px;
+        }
+
+        .step__title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .step__desc {
+            font-size: 0.82rem;
+            color: var(--mid);
+            line-height: 1.55;
+        }
+
+        /* ─── RIGHT COLUMN — STICKY FORM ────────────────────────── */
+        .lp-right {
+            position: sticky;
+            top: 24px;
+        }
+
+        .form-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: 0 6px 36px rgba(0,0,0,.11);
+            overflow: hidden;
+        }
+
+        .form-card__bar { background: var(--gold); height: 5px; }
+
+        .form-card__head {
+            background: var(--navy);
+            padding: 22px 26px 20px;
+        }
+
+        .form-card__badge {
+            display: inline-block;
+            background: rgba(233,179,40,.18);
+            border: 1px solid rgba(233,179,40,.4);
+            color: var(--gold);
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+
+        .form-card__title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.3;
+            margin-bottom: 6px;
+        }
+
+        .form-card__sub {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,.65);
+            line-height: 1.5;
+        }
+
+        .form-card__body { padding: 22px 26px 20px; }
+
+        .form-group { margin-bottom: 13px; }
+
+        .form-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 4px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: .68rem .9rem;
+            border: 1.5px solid var(--border);
+            border-radius: 6px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.87rem;
+            color: #1a202c;
+            background: #fff;
+            transition: border-color .2s, box-shadow .2s;
+            -webkit-appearance: none;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--navy);
+            box-shadow: 0 0 0 3px rgba(0,61,122,.08);
+        }
+
+        .form-group input::placeholder { color: #b0bec5; font-size: .84rem; }
+
+        .btn-submit {
+            width: 100%;
+            padding: .95rem;
+            margin-top: 4px;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: 6px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: .97rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background .2s, transform .15s, box-shadow .2s;
+            letter-spacing: .01em;
+        }
+        .btn-submit:hover {
+            background: var(--gold2);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(233,179,40,.45);
+        }
+        .btn-submit:active { transform: translateY(0); }
+
+        .form-note {
+            font-size: 0.74rem;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: 10px;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* Objections beneath form */
+        .form-card__objections {
+            padding: 14px 26px 18px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .objection {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            font-size: 0.77rem;
+            color: var(--mid);
+            line-height: 1.5;
+        }
+
+        .objection__tick {
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+            background: #e8f5e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+        }
+        .objection__tick svg { width: 9px; height: 9px; }
+
+        /* Scarcity bar */
+        .scarcity-bar {
+            margin: 0 26px 20px;
+            background: #fff8e6;
+            border: 1px solid #f0d070;
+            border-radius: 6px;
+            padding: 10px 14px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .scarcity-bar__icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+        .scarcity-bar__text {
+            font-size: 0.76rem;
+            color: #7a5c00;
+            line-height: 1.5;
+        }
+        .scarcity-bar__text strong { font-weight: 700; color: #5a4000; }
+
+        /* ─── LOGO STRIP ─────────────────────────────────────────── */
+        .lp-logo-strip {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 20px 32px;
+            overflow: hidden;
+        }
+        .lp-logo-strip__inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: nowrap;
+            gap: 12px;
+        }
+        /* Desktop: show static strip, hide carousel */
+        .lp-logo-strip__desktop { display: flex; }
+        .carousel-wrapper { display: none; }
+
+        /* ─── LOGO CAROUSEL keyframe ────────────────────────────── */
+        /* -50% = exactly one set width; duplicate set snaps to same position — loop invisible */
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+        }
+        .logo-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px 12px;
+        }
+        .logo-placeholder img {
+            width: 120px;
+            height: 48px;
+            object-fit: contain;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: filter .2s, opacity .2s;
+        }
+        .logo-placeholder img:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+
+        /* ─── TRUST BAR ──────────────────────────────────────────── */
+        .lp-trust {
+            background: var(--navy);
+            padding: 18px 32px;
+            text-align: center;
+        }
+        .lp-trust p {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,.65);
+            line-height: 1.6;
+        }
+        .lp-trust strong { color: #fff; font-weight: 600; }
+
+        /* ─── FOOTER ─────────────────────────────────────────────── */
+        .lp-footer {
+            background: #f0f3f8;
+            text-align: center;
+            padding: 16px 24px;
+            border-top: 1px solid var(--border);
+        }
+        .lp-footer p { font-size: 0.74rem; color: #94a3b8; }
+        .lp-footer a { color: #64748b; text-decoration: none; }
+        .lp-footer a:hover { color: var(--navy); }
+
+        /* ─── MOBILE ─────────────────────────────────────────────── */
+        @media (max-width: 900px) {
+            .lp-body {
+                grid-template-columns: 1fr;
+                padding: 40px 20px 56px;
+                gap: 40px;
+            }
+            .lp-right { position: static; }
+            .pain-grid { grid-template-columns: 1fr; }
+            .value-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 560px) {
+            .lp-hero { padding: 52px 20px 48px; }
+            .lp-header { padding: 14px 20px; }
+            .lp-header__sep,
+            .lp-header__tag { display: none; }
+            .form-card__body { padding: 18px 20px 16px; }
+            .form-card__head { padding: 18px 20px 16px; }
+            .form-card__objections { padding: 12px 20px 16px; }
+            .scarcity-bar { margin: 0 20px 16px; }
+        }
+
+        /* ─── LOGO CAROUSEL — mobile only ───────────────────────── */
+        @media (max-width: 768px) {
+            /* Hide the static desktop strip */
+            .lp-logo-strip__desktop { display: none; }
+
+            /* Strip padding reduced on mobile */
+            .lp-logo-strip { padding: 16px 0; }
+
+            /* Carousel container — clips overflow so no logos show outside the strip */
+            .carousel-wrapper {
+                display: block;
+                overflow: hidden;
+                width: 100%;
+            }
+
+            /* Scrolling track — 10 logos in one unbroken horizontal row, no wrapping */
+            .carousel-track {
+                display: flex;
+                flex-wrap: nowrap;
+                align-items: center;
+                width: max-content;
+                animation: marquee 14s linear infinite;
+            }
+
+            /* Each logo item — padding keeps logos from touching */
+            .carousel-track .carousel-logo {
+                flex-shrink: 0;
+                padding: 0 24px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            /* Logo image — fixed height, auto width, no width constraint */
+            .carousel-track .carousel-logo img {
+                height: 40px;
+                width: auto;
+                object-fit: contain;
+                filter: grayscale(100%);
+                opacity: 0.7;
+                transition: filter .2s, opacity .2s;
+            }
+
+            .carousel-track .carousel-logo img:hover {
+                filter: grayscale(0%);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════════════════ -->
+<header class="lp-header">
+    <div class="lp-header__left">
+        <a href="index.html" aria-label="Yogel Homepage">
+            <img src="images/Final Yogel Logo new white bg.png" alt="Yogel Limited">
+        </a>
+        <div class="lp-header__sep"></div>
+        <span class="lp-header__tag">One Trusted Supplier.<br>All Your Safety Equipment.</span>
+    </div>
+    <a href="tel:03300166443" class="lp-header__phone">03300 166 443</a>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     HOOK — Bold headline + CTA above the fold
+════════════════════════════════════════════════════════════════ -->
+<section class="lp-hero">
+    <div class="lp-hero__inner">
+        <span class="lp-hero__pill">Free Site Safety Audit</span>
+        <h1>Still Chasing Suppliers When You Should Be Running a Safe Site?</h1>
+        <p class="lp-hero__sub">No more chasing suppliers. No more guessing if you've got the right equipment. One trusted supplier handles everything — starting with a free visit to your site.</p>
+        <span class="lp-hero__who">For H&amp;S Officers, Procurement Heads &amp; MDs across the UK</span>
+        <br>
+        <a href="#apply" class="btn-hero" id="heroCta">Get My Free Expert Site Review &rarr;</a>
+        <p class="lp-hero__cta-note">No cost &nbsp;&middot;&nbsp; No obligation &nbsp;&middot;&nbsp; Not a sales visit</p>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     BODY — Left content column + Right sticky form
+════════════════════════════════════════════════════════════════ -->
+<div class="lp-body">
+
+    <!-- ── LEFT COLUMN ─────────────────────────────────────────── -->
+    <div class="lp-left">
+
+        <!-- STORY: Agitate — Pain Cards -->
+        <div>
+            <span class="sec-label">The Problem</span>
+            <h2 class="sec-heading">Sound Familiar?</h2>
+            <div class="pain-grid">
+
+                <div class="pain-card">
+                    <div class="pain-card__icon">
+                        <!-- Multiple suppliers icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                            <line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+                        </svg>
+                    </div>
+                    <div class="pain-card__title">Too Many Suppliers</div>
+                    <div class="pain-card__desc">Multiple suppliers. Multiple invoices. Multiple points of failure. One of you managing all of it.</div>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-card__icon">
+                        <!-- Clock / chasing icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="pain-card__title">Time Lost Chasing</div>
+                    <div class="pain-card__desc">Delayed deliveries. Unanswered queries. Following up again. Every hour chasing is an hour not spent on safety.</div>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-card__icon">
+                        <!-- Compliance uncertainty icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <div class="pain-card__title">Compliance Uncertainty</div>
+                    <div class="pain-card__desc">Is the equipment you're buying actually right for your site? Without expert guidance, you're just hoping it is.</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- STORY: Transition — Solution banner -->
+        <div class="solution-banner">
+            <div class="solution-banner__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#003d7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+            </div>
+            <div class="solution-banner__text">
+                <strong>Yogel exists to solve exactly this.</strong>
+                <span>One trusted supplier. Expert guidance. And we start with a free site visit so you know exactly what you're dealing with — before you spend a penny.</span>
+            </div>
+        </div>
+
+        <!-- OFFER: Value stack — What's Included -->
+        <div>
+            <span class="sec-label">What's Included</span>
+            <h2 class="sec-heading">The Free Site Safety Audit Covers All of This</h2>
+            <div class="value-grid">
+
+                <div class="value-card">
+                    <div class="value-card__num">1</div>
+                    <div>
+                        <div class="value-card__title">On-Site Risk Identification</div>
+                        <div class="value-card__desc">We walk your site and surface risks that aren't visible from a desk. You stop worrying about what you might have missed.</div>
+                    </div>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-card__num">2</div>
+                    <div>
+                        <div class="value-card__title">HSE Compliance Verification</div>
+                        <div class="value-card__desc">Your equipment and arrangements checked against current HSE regulations. You know exactly where you stand — before an inspector tells you.</div>
+                    </div>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-card__num">3</div>
+                    <div>
+                        <div class="value-card__title">Expert Recommendations</div>
+                        <div class="value-card__desc">Clear, ranked guidance on what your site needs — built around what we actually found. You know what to fix first — no guessing, no overwhelm.</div>
+                    </div>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-card__num">4</div>
+                    <div>
+                        <div class="value-card__title">A Follow-Up Call to Go Through Our Findings</div>
+                        <div class="value-card__desc">After the visit we take time to review everything properly. Then we book a call to walk you through what we found, what it means, and what to prioritise.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- OFFER: What happens next — numbered steps -->
+        <div>
+            <span class="sec-label">What Happens After You Apply</span>
+            <h2 class="sec-heading">Three Steps. No Surprises.</h2>
+            <div class="steps-list">
+
+                <div class="step">
+                    <div class="step__num">1</div>
+                    <div class="step__body">
+                        <div class="step__title">We Review Your Request</div>
+                        <div class="step__desc">We review your request and get back to you within two business days. If it looks like a good fit, we'll arrange a brief call to find out more.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step__num">2</div>
+                    <div class="step__body">
+                        <div class="step__title">A Brief Call to Understand Your Site</div>
+                        <div class="step__desc">We'll learn about your current setup, what you need most, and make sure we're the right fit before booking anything.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step__num">3</div>
+                    <div class="step__body">
+                        <div class="step__title">Your Free On-Site Audit is Booked</div>
+                        <div class="step__desc">We visit at a time that works for you. After the visit we take time to review our findings properly — then we're back in touch to go through everything with you.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div><!-- /lp-left -->
+
+    <!-- ── RIGHT COLUMN — STICKY FORM ──────────────────────────── -->
+    <div class="lp-right" id="apply">
+
+        <div class="form-card">
+            <div class="form-card__bar"></div>
+
+            <div class="form-card__head">
+                <span class="form-card__badge">&#10003;&nbsp; Limited Availability</span>
+                <h3 class="form-card__title">Request Your Free Site Visit</h3>
+                <p class="form-card__sub">This isn't an instant booking — we review every request first. Not every site will be the right fit, and we'd rather tell you that upfront than waste your time.</p>
+            </div>
+
+            <div class="form-card__body">
+                <form name="free-audit" method="POST" data-netlify="true" action="/success.html">
+                    <input type="hidden" name="form-name" value="free-audit">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g. James Robertson" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="jobTitle">Job Title</label>
+                        <input type="text" id="jobTitle" name="jobTitle" placeholder="e.g. Health &amp; Safety Manager" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="companyName">Company Name</label>
+                        <input type="text" id="companyName" name="companyName" placeholder="e.g. Acme Manufacturing Ltd" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. 07700 900000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailAddress">Email Address</label>
+                        <input type="email" id="emailAddress" name="emailAddress" placeholder="e.g. james@acme.co.uk" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Get My Free Expert Site Review &rarr;</button>
+                    <p class="form-note">No obligation. We'll review your details and be in touch within two business days.</p>
+                </form>
+            </div>
+
+            <!-- Objection handling -->
+            <div class="form-card__objections">
+                <div class="objection">
+                    <div class="objection__tick">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <span>This is a genuine assessment — not a sales visit with a clipboard</span>
+                </div>
+                <div class="objection">
+                    <div class="objection__tick">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <span>No obligation to buy anything — before, during, or after</span>
+                </div>
+                <div class="objection">
+                    <div class="objection__tick">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <span>If we're not the right fit, we'll tell you honestly</span>
+                </div>
+            </div>
+
+            <!-- Scarcity -->
+            <div class="scarcity-bar">
+                <span class="scarcity-bar__icon">⚠</span>
+                <p class="scarcity-bar__text">We take on a limited number of audits each month to ensure every visit gets the attention it deserves. If you're thinking about it, don't wait.</p>
+            </div>
+
+        </div><!-- /form-card -->
+    </div><!-- /lp-right -->
+
+</div><!-- /lp-body -->
+
+<!-- ═══════════════════════════════════════════════════════════════
+     TRUST BAR
+════════════════════════════════════════════════════════════════ -->
+<div class="lp-logo-strip">
+    <!-- Desktop: static strip -->
+    <div class="lp-logo-strip__inner lp-logo-strip__desktop">
+        <div class="logo-placeholder"><img src="images/brands/justrite.png" alt="Justrite"></div>
+        <div class="logo-placeholder"><img src="images/brands/eagle.png" alt="Eagle"></div>
+        <div class="logo-placeholder"><img src="images/brands/notrax.png" alt="Notrax"></div>
+        <div class="logo-placeholder"><img src="images/brands/checkers.png" alt="Checkers"></div>
+        <div class="logo-placeholder"><img src="images/brands/brady.png" alt="Brady"></div>
+    </div>
+    <!-- Mobile: auto-scrolling carousel (carousel-wrapper hides overflow; carousel-track animates at -50%) -->
+    <div class="carousel-wrapper">
+        <div class="carousel-track">
+            <!-- Set 1 -->
+            <div class="carousel-logo"><img src="images/brands/justrite.png" alt="Justrite"></div>
+            <div class="carousel-logo"><img src="images/brands/eagle.png" alt="Eagle"></div>
+            <div class="carousel-logo"><img src="images/brands/notrax.png" alt="Notrax"></div>
+            <div class="carousel-logo"><img src="images/brands/checkers.png" alt="Checkers"></div>
+            <div class="carousel-logo"><img src="images/brands/brady.png" alt="Brady"></div>
+            <!-- Set 2 (exact duplicate — enables seamless -50% loop) -->
+            <div class="carousel-logo"><img src="images/brands/justrite.png" alt="Justrite"></div>
+            <div class="carousel-logo"><img src="images/brands/eagle.png" alt="Eagle"></div>
+            <div class="carousel-logo"><img src="images/brands/notrax.png" alt="Notrax"></div>
+            <div class="carousel-logo"><img src="images/brands/checkers.png" alt="Checkers"></div>
+            <div class="carousel-logo"><img src="images/brands/brady.png" alt="Brady"></div>
+        </div>
+    </div>
+</div>
+<div class="lp-trust">
+    <p><strong>Authorised distributor of Justrite, Eagle and other leading H&amp;S brands.</strong></p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════════ -->
+<footer class="lp-footer">
+    <p>&copy; 2026 Yogel Limited. Registered in England &amp; Wales. &nbsp;&middot;&nbsp; <a href="index.html">Back to main site</a></p>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     MOBILE STICKY CTA — appears on mobile only, hides when form is in view
+════════════════════════════════════════════════════════════════ -->
+<a href="#apply" class="sticky-cta" id="stickyCta" aria-label="Get My Free Expert Site Review">Get My Free Expert Site Review &rarr;</a>
+
+<style>
+    /* Mobile sticky CTA — hidden on all sizes by default */
+    .sticky-cta {
+        display: none;
+    }
+
+    /* Mobile only */
+    @media (max-width: 768px) {
+        .sticky-cta {
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            background: #e9b328;
+            color: #003d7a;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-align: center;
+            text-decoration: none;
+            padding: 16px 20px;
+            z-index: 9999;
+            letter-spacing: .01em;
+            box-shadow: 0 -2px 12px rgba(0,0,0,.12);
+            /* Hidden by default — JS will reveal it when appropriate */
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .sticky-cta.is-visible {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        /* Extra bottom padding so sticky bar never covers content */
+        body {
+            padding-bottom: 64px;
+        }
+    }
+</style>
+
+<script>
+    (function () {
+        var btn = document.getElementById('stickyCta');
+        var heroCta = document.getElementById('heroCta');
+        var formPanel = document.getElementById('apply');
+        if (!btn || !heroCta || !formPanel) return;
+
+        // Only run on mobile
+        var mq = window.matchMedia('(max-width: 768px)');
+
+        var heroVisible = false;
+        var formVisible = false;
+
+        function updateButton() {
+            if (!mq.matches) {
+                // Not mobile — ensure button stays hidden
+                btn.classList.remove('is-visible');
+                return;
+            }
+            // Show the sticky button only when NEITHER the hero CTA nor the form is in view
+            if (!heroVisible && !formVisible) {
+                btn.classList.add('is-visible');
+            } else {
+                btn.classList.remove('is-visible');
+            }
+        }
+
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.target === heroCta) {
+                    heroVisible = entry.isIntersecting;
+                } else if (entry.target === formPanel) {
+                    formVisible = entry.isIntersecting;
+                }
+            });
+            updateButton();
+        }, {
+            threshold: 0 // trigger as soon as any part enters/leaves viewport
+        });
+
+        observer.observe(heroCta);
+        observer.observe(formPanel);
+
+        // Re-evaluate if viewport size changes (e.g. orientation change)
+        mq.addEventListener('change', updateButton);
+    })();
+</script>
+
+</body>
+</html>

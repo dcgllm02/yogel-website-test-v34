@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Received — Yogel</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ============================================================
+           RESET & BASE
+           ============================================================ */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #2d3748;
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ============================================================
+           HEADER — Navy background, logo left + tagline
+           ============================================================ */
+        .success-header {
+            background-color: #003d7a;
+            padding: 16px 24px;
+        }
+
+        .success-header__inner {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 14px;
+        }
+
+        .success-header__logo img {
+            height: 48px;
+            width: auto;
+            display: block;
+        }
+
+        .success-header__divider {
+            width: 1px;
+            height: 36px;
+            background-color: rgba(255,255,255,0.25);
+            flex-shrink: 0;
+        }
+
+        .success-header__tagline {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: rgba(255,255,255,0.75);
+            letter-spacing: 0.02em;
+            line-height: 1.4;
+        }
+
+        /* ============================================================
+           MAIN
+           ============================================================ */
+        .success-main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 56px 24px 64px;
+        }
+
+        .success-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 32px rgba(0, 0, 0, 0.09);
+            width: 100%;
+            max-width: 540px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* Gold top bar */
+        .success-card__bar {
+            background-color: #e9b328;
+            height: 5px;
+            width: 100%;
+        }
+
+        .success-card__body {
+            padding: 48px 44px 44px;
+        }
+
+        /* Logomark — used as success symbol */
+        .success-card__mark {
+            display: block;
+            margin: 0 auto 28px;
+            height: 120px;
+            width: auto;
+        }
+
+        /* Headline */
+        .success-card__headline {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #003d7a;
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        /* Subheading */
+        .success-card__subhead {
+            font-size: 0.97rem;
+            font-weight: 500;
+            color: #2d3748;
+            line-height: 1.65;
+            margin-bottom: 20px;
+        }
+
+        /* Contact paragraph */
+        .success-card__contact {
+            font-size: 0.88rem;
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 36px;
+        }
+
+        .success-card__contact a {
+            color: #003d7a;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .success-card__contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* CTA button */
+        .success-btn {
+            display: inline-block;
+            background-color: #e9b328;
+            color: #003d7a;
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            font-size: 0.97rem;
+            font-weight: 700;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            letter-spacing: 0.01em;
+            transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+        }
+
+        .success-btn:hover {
+            background-color: #d4a01e;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(233, 179, 40, 0.45);
+        }
+
+        .success-btn:active {
+            transform: translateY(0);
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .success-footer {
+            background-color: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            padding: 18px 24px;
+        }
+
+        .success-footer p {
+            font-size: 0.75rem;
+            color: #94a3b8;
+        }
+
+        /* ============================================================
+           RESPONSIVE
+           ============================================================ */
+        @media (max-width: 560px) {
+            .success-card__body {
+                padding: 36px 24px 32px;
+            }
+
+            .success-card__headline {
+                font-size: 1.3rem;
+            }
+
+            .success-card__mark {
+                height: 96px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="success-header">
+    <div class="success-header__inner">
+        <a href="index.html" class="success-header__logo" aria-label="Yogel Homepage">
+            <img src="images/Final Yogel Logo new white bg.png" alt="Yogel Limited">
+        </a>
+        <div class="success-header__divider"></div>
+        <span class="success-header__tagline">One Trusted Supplier.<br>All Your Safety Equipment.</span>
+    </div>
+</header>
+
+<!-- ============================================================
+     MAIN
+     ============================================================ -->
+<main class="success-main">
+    <div class="success-card">
+        <div class="success-card__bar"></div>
+        <div class="success-card__body">
+
+            <!-- Logomark as success symbol -->
+            <img
+                src="images/Final Yogel Logo new white bg.png"
+                alt="Yogel"
+                class="success-card__mark"
+            >
+
+            <!-- Headline -->
+            <h1 class="success-card__headline">Thank You — We've Received Your Request</h1>
+
+            <!-- Subheading -->
+            <p class="success-card__subhead">A Yogel specialist will review your details and be in touch within two business days.</p>
+
+            <!-- Contact paragraph -->
+            <p class="success-card__contact">
+                In the meantime, if you have an urgent enquiry, call us directly on
+                <a href="tel:03300166443">03300 166 443</a>
+                or email
+                <a href="mailto:info@yogel.co.uk">info@yogel.co.uk</a>.
+            </p>
+
+            <!-- CTA button -->
+            <a href="index.html" class="success-btn">Back to Yogel</a>
+
+        </div>
+    </div>
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="success-footer">
+    <p>&copy; 2026 Yogel Limited. Registered in England &amp; Wales.</p>
+</footer>
+
+</body>
+</html>

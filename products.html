@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Yogel — Health &amp; Safety Equipment</title>
+    <meta name="description" content="Browse Yogel's range of health and safety equipment including Justrite chemical storage cabinets, PPE, spill containment, and more. Authorised UK distributor.">
+    <link rel="canonical" href="https://yogel.co.uk/products.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Products page specific styles */
+        .page-hero {
+            background: linear-gradient(135deg, var(--navy-blue) 0%, #005099 100%);
+            padding: 60px 0;
+            text-align: center;
+        }
+        .page-hero h1 { color: var(--white); }
+        .page-hero p  { color: #c8d9ec; max-width: 640px; margin: 0 auto; }
+
+        .products-intro {
+            background: var(--white);
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .product-category {
+            padding: 60px 0;
+        }
+
+        .product-category:nth-child(even) {
+            background: var(--light-gray);
+        }
+
+        .category-header {
+            margin-bottom: 2.5rem;
+        }
+
+        .category-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--teal-blue);
+            background-color: rgba(103, 178, 237, 0.1);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            margin-bottom: 0.75rem;
+        }
+
+        .category-header h2 {
+            margin-bottom: 0.75rem;
+        }
+
+        .category-header p {
+            color: var(--slate-gray);
+            max-width: 700px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid var(--mid-gray);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+            transition: box-shadow var(--transition), transform var(--transition);
+        }
+
+        .product-card:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-2px);
+        }
+
+        .product-card__brand {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--teal-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .product-card p {
+            font-size: 0.9rem;
+            color: var(--slate-gray);
+            margin-bottom: 0;
+        }
+
+        .products-cta {
+            background: var(--navy-blue);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .products-cta h2 { color: var(--white); }
+        .products-cta p  { color: #c8d9ec; max-width: 600px; margin: 0 auto 2rem; }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+    <nav class="nav">
+        <a href="index.html" class="nav__logo" aria-label="Yogel Homepage">
+            <img src="images/FINAL yogel-logo-transparent.png" alt="Yogel Limited">
+        </a>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="index.html#problem">The Problem</a></li>
+            <li><a href="index.html#solution">Our Solution</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="products.html" style="color: var(--navy-blue); font-weight: 600;">Products</a></li>
+            <li><a href="index.html#contact" class="btn btn--primary">Speak to a Specialist</a></li>
+        </ul>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+</header>
+
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="container">
+        <h1>Health &amp; Safety Equipment</h1>
+        <p>Everything your site needs, from a single trusted source. All products are sourced from authorised manufacturers and meet UK and EU compliance standards.</p>
+    </div>
+</section>
+
+<!-- Intro -->
+<section class="products-intro">
+    <div class="container">
+        <p class="lead" style="max-width: 760px; margin: 0 auto;">Not sure which product is right for your site? That is exactly what we are here for. <a href="index.html#contact">Speak to a specialist</a> and we will guide you to the right solution for your specific compliance requirements — no guesswork required.</p>
+    </div>
+</section>
+
+<!-- Chemical Storage -->
+<section id="chemical-storage" class="product-category">
+    <div class="container">
+        <div class="category-header">
+            <span class="category-label">Best Seller</span>
+            <h2>Chemical Storage Cabinets</h2>
+            <p>Justrite chemical storage cabinets are our most in-demand product. Designed for the safe storage of flammable liquids, corrosives, and hazardous materials, they are a compliance essential for manufacturing, chemical, and warehousing sites.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Flammable Liquid Safety Cabinets</h3>
+                <p>FM-approved cabinets for the storage of flammable and combustible liquids. Available in a range of sizes from 4 to 120 gallons.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Corrosive Storage Cabinets</h3>
+                <p>Specially lined cabinets designed for the safe storage of acids, bases, and other corrosive chemicals.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Pesticide &amp; Agrochemical Cabinets</h3>
+                <p>Secure, compliant storage for pesticides and agrochemicals, with features designed to prevent unauthorised access.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Eagle</div>
+                <h3>Safety Storage Cabinets</h3>
+                <p>A comprehensive range of Eagle safety cabinets for flammable, corrosive, and general hazardous material storage.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Battery Cabinets -->
+<section id="battery-cabinets" class="product-category">
+    <div class="container">
+        <div class="category-header">
+            <span class="category-label">Growing Demand</span>
+            <h2>Lithium Battery Safety Cabinets</h2>
+            <p>As lithium battery use grows across warehousing and logistics operations, the risk of thermal runaway events increases. Our battery safety cabinets are designed to contain fires and protect your site.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Lithium Battery Charging Cabinets</h3>
+                <p>Fireproof cabinets designed specifically for the safe charging of lithium-ion batteries, including those used in forklifts and AGVs.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Lithium Battery Storage Cabinets</h3>
+                <p>Secure storage for lithium batteries not in use, with ventilation and fire containment features to protect your facility.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PPE -->
+<section id="ppe" class="product-category">
+    <div class="container">
+        <div class="category-header">
+            <span class="category-label">Personal Protection</span>
+            <h2>PPE &amp; Personal Protection</h2>
+            <p>A comprehensive range of personal protective equipment for manufacturing, warehousing, chemical, and industrial environments. All products meet current UK and EU PPE regulations.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <h3>Head Protection</h3>
+                <p>Safety helmets and hard hats suitable for construction, manufacturing, and industrial environments.</p>
+            </div>
+            <div class="product-card">
+                <h3>Eye &amp; Face Protection</h3>
+                <p>Safety glasses, goggles, and face shields for chemical splash, impact, and UV protection.</p>
+            </div>
+            <div class="product-card">
+                <h3>Hand Protection</h3>
+                <p>Gloves for chemical resistance, cut protection, heat resistance, and general handling.</p>
+            </div>
+            <div class="product-card">
+                <h3>Respiratory Protection</h3>
+                <p>Disposable and reusable respirators for dust, fumes, and chemical vapour protection.</p>
+            </div>
+            <div class="product-card">
+                <h3>Foot Protection</h3>
+                <p>Safety footwear with steel toe caps, chemical resistance, and anti-slip properties.</p>
+            </div>
+            <div class="product-card">
+                <h3>High-Visibility Clothing</h3>
+                <p>Hi-vis vests, jackets, and trousers for warehouse, logistics, and outdoor environments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Spill Containment -->
+<section id="spill-containment" class="product-category">
+    <div class="container">
+        <div class="category-header">
+            <span class="category-label">Environmental Compliance</span>
+            <h2>Spill Containment &amp; Bunding</h2>
+            <p>Prevent environmental incidents and maintain HSE compliance with our range of spill containment products. Essential for any site handling liquids, chemicals, or oils.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Spill Pallets &amp; Bunds</h3>
+                <p>IBC bunds, drum spill pallets, and modular bunding systems for chemical and oil storage areas.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Spill Kits</h3>
+                <p>General purpose, chemical, and oil-only spill kits for rapid response to spill incidents.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Justrite</div>
+                <h3>Drip Trays &amp; Drain Covers</h3>
+                <p>Portable drip trays and drain covers to prevent liquid ingress into drainage systems.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Matting & Signage -->
+<section id="matting-signage" class="product-category">
+    <div class="container">
+        <div class="category-header">
+            <span class="category-label">Workplace Safety</span>
+            <h2>Anti-Fatigue Matting, Signage &amp; Cable Management</h2>
+            <p>Complete your site's safety setup with our range of workplace safety products from leading brands Notrax, Brady, and Checkers.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-card__brand">Notrax</div>
+                <h3>Anti-Fatigue Matting</h3>
+                <p>Ergonomic floor matting for production lines, assembly areas, and standing workstations. Reduces fatigue and the risk of musculoskeletal injury.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Brady</div>
+                <h3>Safety Signage &amp; Labelling</h3>
+                <p>Comprehensive range of safety signs, hazard labels, pipe markers, and lockout/tagout products for HSE compliance.</p>
+            </div>
+            <div class="product-card">
+                <div class="product-card__brand">Checkers</div>
+                <h3>Cable &amp; Hose Management</h3>
+                <p>Cable protectors, hose bridges, and cord covers to eliminate trip hazards in busy warehouse and production environments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="products-cta">
+    <div class="container">
+        <h2>Not Sure What Your Site Needs?</h2>
+        <p>Our specialists are here to guide you. Tell us about your site and your current setup, and we will recommend the right products for your specific compliance requirements.</p>
+        <a href="index.html#contact" class="btn btn--primary">Speak to a safety equipment specialist</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <img src="images/Final Yogel Logo new white bg.png" alt="Yogel Limited" style="height:44px; border-radius:4px;">
+                <p style="margin-top: 0.75rem;">One Trusted Supplier.<br>All Your Safety Equipment.</p>
+            </div>
+            <div class="footer__links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Yogel</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:03300166443">03300 166 443</a></li>
+                    <li><a href="mailto:info@yogel.co.uk">info@yogel.co.uk</a></li>
+                    <li><a href="https://yogel.co.uk">yogel.co.uk</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 Yogel Limited. All rights reserved. Registered in England &amp; Wales.</p>
+            <p>Authorised distributor of Justrite, Eagle and other leading H&amp;S brands.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', function () {
+        const open = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+</script>
+</body>
+</html>
